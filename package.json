@@ -1,0 +1,32 @@
+{
+  "name": "ytb-transcript-api",
+  "version": "1.0.0",
+  "description": "RESTful API server to fetch transcripts and metadata from YouTube videos",
+  "scripts": {
+    "dev": "next dev -p 8386",
+    "build": "next build",
+    "start": "next start -p 8386",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "youtube",
+    "transcript",
+    "api",
+    "next.js",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.3.0"
+  }
+}
